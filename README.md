@@ -1,0 +1,1 @@
+# Ardu-nonun-okudu-u-sensoru-pythonds-g-r-nt-lemek
