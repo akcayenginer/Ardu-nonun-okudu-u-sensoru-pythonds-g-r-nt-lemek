@@ -1,0 +1,15 @@
+import serial
+import time
+arduino123=serial.Serial("COM3",9600)
+i=0
+while i<10:
+    veri=str(arduino123.readline())
+    print(veri)
+    print("6")
+    print(len(veri)-5)
+    print("7")
+    
+    son=veri[2:int(len(veri)-5)]
+    print("okunan veri:",son)
+    time.sleep(0.5)
+    i+=1
